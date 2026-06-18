@@ -1,0 +1,38 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    user-select: none;
+}
+
+.block {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 80px;
+    gap: 50px;
+}
+
+.block .cell {
+    width: 330px;
+    height: 380px;
+    border-radius: 15px;
+    border: 2px solid darkblue;
+    transition: 1s;
+    box-shadow: 0 8px 20px black;
+}
+
+.block .cell .card {
+    width: 100%;
+    height: 100%;
+    overflow: hidden; 
+    border-radius: 15px;
+    transition: 1s;
+}
+
+.block .cell .card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    pointer-events: none;
+}
